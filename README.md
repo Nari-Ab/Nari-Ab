@@ -46,7 +46,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Nari-Ab&hide_border=true&background=0D1117&stroke=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6B7280" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Nari-Ab&hide_border=true&background=0D1117&stroke=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6B7280&timezone=Asia%2FAlmaty" alt="GitHub streak" />
 
 <br/><br/>
 
